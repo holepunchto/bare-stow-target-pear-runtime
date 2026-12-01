@@ -1,10 +1,6 @@
 exports.name = 'pear-runtime'
 exports.isolation = 'process'
-exports.linked = false
 exports.offload = true
-exports.format = 'bundle'
-exports.encoding = null
-exports.extension = '.bundle'
 exports.hosts = [
   'darwin-arm64',
   'darwin-x64',
@@ -16,7 +12,7 @@ exports.hosts = [
 
 exports.languages = {
   javascript: {
-    options: { module: 'cjs' },
+    languageOptions: { module: 'cjs' },
     generate: javascript
   }
 }

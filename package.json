@@ -44,7 +44,7 @@
   },
   "homepage": "https://github.com/holepunchto/bare-stow-target-pear-runtime#readme",
   "peerDependencies": {
-    "bare-stow": "^0.3.12"
+    "bare-stow": "^0.4.0"
   },
   "devDependencies": {
     "bare-path": "^3.1.2",

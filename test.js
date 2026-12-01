@@ -14,7 +14,7 @@ function snapshot(t, client = null) {
   const { source, types } = target.languages.javascript.generate({
     bundle: './index.bundle',
     client,
-    options: target.languages.javascript.options
+    languageOptions: target.languages.javascript.languageOptions
   })
 
   t.snapshot(source, 'harness')
@@ -23,8 +23,7 @@ function snapshot(t, client = null) {
 
 test('generate', (t) => {
   t.is(target.name, 'pear-runtime')
-  t.is(target.format, 'bundle')
-  t.alike(target.languages.javascript.options, { module: 'cjs' })
+  t.alike(target.languages.javascript.languageOptions, { module: 'cjs' })
   snapshot(t)
 })
 
@@ -32,7 +31,7 @@ test('generate declares the packages the harness imports', (t) => {
   const { dependencies } = target.languages.javascript.generate({
     bundle: './index.bundle',
     client: null,
-    options: target.languages.javascript.options
+    languageOptions: target.languages.javascript.languageOptions
   })
 
   t.alike(dependencies, { 'bare-stow-host': '^0.2.0' })

@@ -14,6 +14,6 @@
     }
   },
   "dependencies": {
-    "bare-stow-runtime": "^0.1.0"
+    "bare-stow-runtime": "^0.1.2"
   }
 }
